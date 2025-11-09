@@ -1,0 +1,76 @@
+/* Basic page setup */
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  margin: 0;
+  background-color: #f7f9fc;
+  color: #333;
+}
+
+/* Header styling */
+header {
+  background-color: #0066cc;
+  color: white;
+  text-align: center;
+  padding: 40px 10px;
+}
+header img{width: 150px;
+height: 150px;
+border-radius:50% ;
+border: 5px lightcyan;
+text-align: left;
+ }
+header content{ margin-bottom: 10px;
+  font-size: 2em;}
+
+
+.header h1 {
+  margin-bottom: 10px;
+  font-size: 2em;
+}
+
+
+
+
+/* Section layout */
+section {
+  background-color: white;
+  margin: 20px auto;
+  padding: 20px;
+  width: 90%;
+  max-width: 800px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+/* Section headings */
+h2 {
+  color: #0066cc;
+  border-bottom: 2px solid #0066cc;
+  padding-bottom: 5px;
+}
+
+/* Skills list */
+.skills-list {
+  list-style-type: square;
+  padding-left: 20px;
+}
+
+/* Contact links */
+a {
+  color: #0066cc;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 15px;
+  background-color: #004c99;
+  color: white;
+  margin-top: 30px;
+}
